@@ -8,7 +8,6 @@ attributes (POSITION, NORMAL, etc.), accessor references, and bounding box dimen
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Optional, Tuple
 
-# glTF Primitive Rendering Modes
 MODE_POINTS = 0
 MODE_LINES = 1
 MODE_LINE_LOOP = 2
