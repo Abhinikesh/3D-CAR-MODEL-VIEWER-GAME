@@ -115,7 +115,6 @@ def inspect_geometry(gltf_data: Optional[Dict[str, Any]]) -> GeometryInfo:
                     pos_acc = accessors[pos_acc_idx]
                     vertex_count = pos_acc.get("count", 0)
 
-                    # Extract Bounding Box from accessor min/max
                     if "min" in pos_acc and "max" in pos_acc:
                         min_vals = pos_acc["min"]
                         max_vals = pos_acc["max"]
