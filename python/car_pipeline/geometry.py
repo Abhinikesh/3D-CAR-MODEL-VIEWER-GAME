@@ -2,7 +2,7 @@
 Geometry & Mesh Topology Inspector.
 
 Analyzes meshes, primitives, vertex/triangle counts, primitive topology,
-attributes (POSITION, NORMAL, etc.), accessor references, and bounding box dimensions.
+attributes (POSITION, NORMAL, accessor references, and bounding box dimensions.
 """
 
 from dataclasses import dataclass, field
